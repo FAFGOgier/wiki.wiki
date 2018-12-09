@@ -51,4 +51,41 @@ On peut rapidement donner un waypoint à un avion. Il suffit
 - et ensuite de cliquer à l'endroit où l'on veut poser le waypoint.
 - si on continue, on va poser un second waypoint, relié au premier par une flèche rouge.
 
+Les deux waypoints devraient plus ou moins ressembler à l'image ci-dessous (sans le "mission begin" ni le "timer" que je vais expliquer).
+
+(![deux waypoints](/FAFGOgier/wiki/blob/master/images/wp.png))
+
+Si on lance la mission, l'avion ne suivra pas les waypoints. Pourquoi ? parce qu'un waypoint est un ordre, et que le système ne sais pas quel ordre est actif. 
+
+Du coup, on va activer le premier waypoint en début de mission:
+
+- on pose d'abord un "Translator: Mission begin", qui est activé au début de la mission. On peut en avoir plusieurs sur une carte si c'est plus pratique
+- logiquement, il faudrait que ce "Mission begin" active le premier waypoint. Mais il faut un peu de temps pour que les avions apparaissent vraiment sur la carte. Du coup, pour éviter de donner des ordres à des machines qui ne sont pas encore là, on laisse un petit temps d'attente entre le début de la mission et l'activation du waypoint, en posant un `Trigger: Timer`, fixé à 2 secondes.
+- les flèches rouges servent à donner l'ordre des événements (entre autres). Ce sont des liens "target". On peut en poser facilement en sélectionnant l'événement de départ, puis en pressant sur `shift-t`. Le curseur de la souris se transforme, et il ne reste plus qu'à cliquer sur la cible.
+- reliez ainsi le "Mission Begin" au "Timer", puis le "Timer" au premier waypoint
+- le second waypoint est déjà relié au premier : quand on atteint le premier waypoint, le second waypoint devient le nouvel objectif.
+
+Ces liens rouges sont des liens "targets". Ils ont des utilisations multiples selon les éléments qu'ils relient.
+
+- vous remarquez que les waypoints ont été automatiquement reliés à l'avion adverse par des flèches vertes. Ce sont des liens "objet", qu'on peut mettre en place de la même manière que les liens "targets", mais en pressant `shift-o` au lieu de `shift-t`. Les liens objets désignent souvent l'objet auquel on donne un ordre. Par exemple, l'ordre `cover`, qui ordonne à un avion d'en couvrir un autre, prend comme objet l'avion d'escorte, et comme target l'avion à escorter.
+
+Sauvegardez et lancez la mission (ou non) : l'avion adverse prend le cap que vous avez demandé, mais n'est pas très agressif quand vous l'approchez.
+
+## Régler l'agressivité d'un avion lors de ses déplacements
+
+Dans notre cas, l'avion adverse cherche d'abord à rejoindre son waypoint; il n'agresse que si on l'attaque. C'est à cause du réglage du waypoint. Pour changer cela, il faut cliquer sur chaque waypoint (double-clic) pour ouvrir les propriétés avancées.
+
+Dans celles-ci, on va choisir :
+
+- priority : **low** 
+- et changer la vitesse, tant qu'on y est.
+
+**priority** peut prendre les valeurs
+- high : le véhicule cherche à tout prix à se diriger vers son waypoint; il ne se défend même pas ;
+- medium : le véhicule se défend, mais ne se détourne pas de sa route pour attaquer (valeur par défaut)
+- low : le véhicule attaque s'il voit un ennemi
+
+En pratique, si on a réglé un waypoint, qu'on le sélectionne et qu'on crée les waypoints suivants en utilisant shift-clic, ceux-ci reprennent les réglages faits sur le waypoint sélectionné.
+
+Voilà, nous avons une première mission de combat aérien. Fonctionnelle, mais pas passionnante.
 
