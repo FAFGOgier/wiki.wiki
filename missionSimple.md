@@ -35,4 +35,20 @@ Nous avons maintenant un avion russe, pilotable, en vol.
 
 - prendre un avion adverse, par exemple un bf109f2
 - le poser, lui donner une altitude
-- orientez-le ! ça peut se faire en modifiant "AY", et en donnant le cap en degrés; ou plus souvent en zoomant jusqu'à ce qu'un petit carré rouge apparaisse. Il permet d'orienter interactivement l'avion. On peut aussi maintenir la touche contrôle enfoncée. Pour bien voir l'orientation, le mieux est de travailler en mode "camera" (![le bouton avec une flèche vers le bas](/FAFGOgier/wiki/blob/master/images/toggleCamera.png)  
+- orientez-le ! ça peut se faire en modifiant "AY", et en donnant le cap en degrés; ou plus souvent en zoomant jusqu'à ce qu'un petit carré rouge apparaisse. Il permet d'orienter interactivement l'avion. On peut aussi maintenir la touche contrôle enfoncée. Pour bien voir l'orientation, le mieux est de travailler en mode "camera" (![le bouton avec une flèche vers le bas](/FAFGOgier/wiki/blob/master/images/toggleCamera.png))
+- faites-en une **entité liée**
+- réglez son AI, sa nationalité, et choisissez comme départ "In air"
+
+## Donnons un waypoint à l'avion adverse
+
+Sans but, un avion tourne en rond indéfiniment. Nous allons donc donner un but à notre adversaire.
+
+L'idée (très importante dans l'éditeur de missions), c'est qu'un waypoint, une fois activé, est une commande qui demande à l'avion de rejoindre un point donné. Une fois que ce waypoint est atteint, l'avion va aller vers le waypoint suivant.
+
+On peut rapidement donner un waypoint à un avion. Il suffit 
+- de sélectionner l'avion
+- de garder la touche shift enfoncée
+- et ensuite de cliquer à l'endroit où l'on veut poser le waypoint.
+- si on continue, on va poser un second waypoint, relié au premier par une flèche rouge.
+
+
