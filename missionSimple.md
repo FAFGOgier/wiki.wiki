@@ -35,4 +35,4 @@ Nous avons maintenant un avion russe, pilotable, en vol.
 
 - prendre un avion adverse, par exemple un bf109f2
 - le poser, lui donner une altitude
-- orientez-le ! ça peut se faire en modifiant "AY", et en donnant le cap en degrés; ou plus souvent en zoomant jusqu'à ce qu'un petit carré rouge apparaisse. Il permet d'orienter interactivement l'avion. On peut aussi maintenir la touche contrôle enfoncée. Pour bien voir l'orientation, le mieux est de travailler en mode "camera" (  
+- orientez-le ! ça peut se faire en modifiant "AY", et en donnant le cap en degrés; ou plus souvent en zoomant jusqu'à ce qu'un petit carré rouge apparaisse. Il permet d'orienter interactivement l'avion. On peut aussi maintenir la touche contrôle enfoncée. Pour bien voir l'orientation, le mieux est de travailler en mode "camera" (![le bouton avec une flèche vers le bas](/FAFGOgier/wiki/blob/master/images/toggleCamera.png)  
