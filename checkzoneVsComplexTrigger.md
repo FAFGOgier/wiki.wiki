@@ -14,6 +14,9 @@ En utilisant le serveur dédié externe **DServer**, en revanche, le trigger **C
 * il faut avoir demandé un login et un mot de passe pour avoir un compte spécifique pour DServer. C'est gratuit et accordé automatiquement.
 * il y a des petits problèmes d'interaction entre DServer et le trackir. En gros, si on lance à la fois le jeu et DServer sur la même machine, il faut que le jeu tourne au moment où on lance DServer, sinon, il capture les informations du trackir, et celui-ci ne fonctionne pas.
 
+Le **ComplexTrigger** fonctionne dans tous les cas. En terme de charge de la machine, je ne sais pas s'il y a une différence notable entre les deux, mais il est possible que **CheckZone** soit plus efficace.
 
-Jusqu'à récemment, seul le "ComplexTrigger" fonctionnait en multi. Après essai, il semble que "CheckZone" fonctionne maintenant en dog et en coop.
+Leur mise en place est assez différente : 
+* Le trigger **CheckZone** n'est pas actif par défaut. Il faut le mettre en aval d'un événement quelconque, souvent un simple *BEGIN MISSION*. En revanche, les événements déclenchés par **CheckZone** sont simples à mettre en oeuvre : un lien Tat
+* 
 
