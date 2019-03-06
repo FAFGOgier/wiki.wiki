@@ -17,6 +17,11 @@ En utilisant le serveur dédié externe **DServer**, en revanche, le trigger **C
 Le **ComplexTrigger** fonctionne dans tous les cas. En terme de charge de la machine, je ne sais pas s'il y a une différence notable entre les deux, mais il est possible que **CheckZone** soit plus efficace.
 
 Leur mise en place est assez différente : 
-* Le trigger **CheckZone** n'est pas actif par défaut. Il faut le mettre en aval d'un événement quelconque, souvent un simple *BEGIN MISSION*. En revanche, les événements déclenchés par **CheckZone** sont simples à mettre en oeuvre : un lien Tat
-* 
+* Le trigger **CheckZone** n'est pas actif par défaut. Il faut le mettre en aval d'un événement quelconque, souvent un simple *BEGIN MISSION*. En revanche, les événements déclenchés par **CheckZone** sont simples à mettre en oeuvre : un lien Target fait l'affaire.
+* Le trigger **ComplexTrigger** est actif par défaut. Pas besoin de le relier à quoi que ce soit en amont (on peut évidemment le désactiver explicitement si on veut). En aval, il faut :
+  * choisir le type de troupes qui déclencheront le trigger
+  * choisir les événements gérés par le trigger (entrée dans la zone, tir de flare, etc...)
+  * pour chaque événement, mettre un lien vers la commande activée par l'événement.
+
+
 
